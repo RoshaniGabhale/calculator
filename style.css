@@ -1,0 +1,36 @@
+body {
+    background: linear-gradient(135deg, #3ab4ec, #fc9cdc,#00ff90);
+    font-family: Consolas, monospace;
+}
+
+.calculator {
+    color: #aaa;
+    width: 500px;
+    height: 800px;
+    background: #1b1131;
+    border-radius: 15px; 
+}
+
+.display {
+    height: 55px;
+    font-size: 22px;
+    text-align: right;
+    background: #ee7fd2;
+    color: #6e9e89;
+    border: none;
+}
+
+.history {
+    color: #aaa;
+    font-size: 30px;
+    height: 20px;
+    width: 30px;
+}
+
+button {
+    color:#4fb9eb;
+    width: 100px;
+    height: 80px;
+    font-size: 50px;
+    border-radius: 30px !important;
+}
